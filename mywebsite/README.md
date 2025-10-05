@@ -1,0 +1,1 @@
+This is a dummy portfolio website created to test Django skills.
